@@ -19,7 +19,7 @@ python app.py --host 127.0.0.1 --port 3000
 
 ### Option 2 — Run via the thin Node proxy (`3000` -> `5055`)
 
-Requires Node.js 22+ (uses native `.ts` execution) and Python 3.11+:
+Requires Node.js 22.18+ (uses native `.ts` execution) and Python 3.11+:
 
 ```bash
 node server.ts
@@ -31,8 +31,22 @@ node server.ts
 
 - **Production / Clean First Run (default):** Starts with an empty database (`0` accounts) and displays the **First-Run Setup Wizard** to create the real Administrator account and initial Workspace. No hardcoded admin Login ID or demo password ships active by default.
 - **Demo Mode:** Set `AXITEX_SEED_DEMO=1` before first startup to seed sample teams, projects, timesheets, and demo workspaces:
+
+  macOS/Linux:
   ```bash
   AXITEX_SEED_DEMO=1 python app.py --host 127.0.0.1 --port 3000
+  ```
+
+  Windows PowerShell:
+  ```powershell
+  $env:AXITEX_SEED_DEMO = "1"
+  python app.py --host 127.0.0.1 --port 3000
+  Remove-Item Env:AXITEX_SEED_DEMO
+  ```
+
+  Windows Command Prompt:
+  ```bat
+  set AXITEX_SEED_DEMO=1 && python app.py --host 127.0.0.1 --port 3000
   ```
 
 ## Environment Variables
