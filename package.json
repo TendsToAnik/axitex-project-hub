@@ -1,0 +1,15 @@
+{
+  "name": "axitex-project-hub",
+  "private": true,
+  "version": "5.0.0",
+  "type": "module",
+  "description": "Axitex Project Hub — Python 3 runtime with optional Node reverse proxy",
+  "scripts": {
+    "start": "python app.py --host 0.0.0.0 --port 3000",
+    "dev": "node server.ts",
+    "test": "python -m unittest discover -s tests -v"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

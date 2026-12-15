@@ -1,0 +1,8 @@
+{
+  "name": "Axitex Project Hub",
+  "description": "Python-powered project management platform by Axitex Software featuring drag-and-drop Kanban boards, interactive Gantt scheduling, timesheets, global team collaboration, and the Estimate Ai assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

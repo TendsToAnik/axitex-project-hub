@@ -1,0 +1,30 @@
+# Environments & secrets
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Databases & local uploads
+*.db
+*.db-wal
+*.db-shm
+*.sqlite*
+uploads/
+
+# Archives & build artifacts
+*.zip
+*.tar.gz
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
